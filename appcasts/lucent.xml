@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Lucent</title>
+    <item>
+      <title>Version 1.0.1</title>
+      <pubDate>Thu, 03 Dec 2026 22:52:39 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First Public Preview Release</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.1/Lucent-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="z83djN+mmGcVgF3K767dz+3owUhiv7lJ3YlqjfCj7cq4UyEhdce7+YTIP5I11KrDhHC9onM2Q+fkk1icK8KrDQ==" length="1145666" />
+    </item>
+  </channel>
+</rss>
