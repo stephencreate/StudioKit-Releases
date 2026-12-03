@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Cleave</title>
+    <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Thu, 03 Dec 2026 22:49:30 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First Public Preview Release</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.2/Cleave-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="D2CqJb0vHB1eP7YRE3x/vFRGj5HzA2Ta1Z65H83U8eZ2W5ov7efY/xUHI7BacSgXkFBWD81qzANqQsQ4bUnPBg==" length="2814245" />
+    </item>
+  </channel>
+</rss>

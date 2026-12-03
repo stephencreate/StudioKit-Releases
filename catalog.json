@@ -1,0 +1,48 @@
+{
+  "apps": [
+    {
+      "name": "Cleave",
+      "bundleID": "design.stephenunderwood.cleave",
+      "summary": "Split long videos into episodes without re-encoding.",
+      "symbol": "scissors",
+      "accent": "#E3453D",
+      "accent2": "#FF9E4D",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/cleave.xml",
+      "minimumSystemVersion": "14.0",
+      "order": 4
+    },
+    {
+      "name": "ColourConvert",
+      "bundleID": "com.stephenunderwood.colourconvert",
+      "summary": "Drag-and-drop colour profile conversion, plus a floating palette.",
+      "symbol": "paintpalette.fill",
+      "accent": "#141A45",
+      "accent2": "#454CBD",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/colourconvert.xml",
+      "minimumSystemVersion": "14.0",
+      "order": 2
+    },
+    {
+      "name": "Lucent",
+      "bundleID": "design.stephenunderwood.lucent",
+      "summary": "A see-through glass ruler that floats over everything.",
+      "symbol": "ruler",
+      "accent": "#785CFF",
+      "accent2": "#FF73A8",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/lucent.xml",
+      "minimumSystemVersion": "14.0",
+      "order": 3
+    },
+    {
+      "name": "Parity",
+      "bundleID": "com.stephenunderwood.parity",
+      "summary": "Compare folders across drives and back up what's missing.",
+      "symbol": "externaldrive.badge.checkmark",
+      "accent": "#2663E9",
+      "accent2": "#20CFC1",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/parity.xml",
+      "minimumSystemVersion": "14.0",
+      "order": 1
+    }
+  ]
+}
