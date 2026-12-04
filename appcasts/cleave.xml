@@ -3,13 +3,13 @@
   <channel>
     <title>Cleave</title>
     <item>
-      <title>Version 1.0.2</title>
-      <pubDate>Thu, 03 Dec 2026 22:49:30 +0000</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>Version 1.0.3</title>
+      <pubDate>Fri, 04 Dec 2026 00:43:15 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>First Public Preview Release</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.2/Cleave-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="D2CqJb0vHB1eP7YRE3x/vFRGj5HzA2Ta1Z65H83U8eZ2W5ov7efY/xUHI7BacSgXkFBWD81qzANqQsQ4bUnPBg==" length="2814245" />
+      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.3/Cleave-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="N8PD5zdHTW9mVCD6rw2W2GiKIheM4UQ+8FYyPtHxxpIyqg0orAQhVimtwuPuPQ1aBVoDZcEfgVPIhW57h2W/BA==" length="2784066" />
     </item>
   </channel>
 </rss>

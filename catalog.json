@@ -9,6 +9,7 @@
       "accent2": "#FF9E4D",
       "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/cleave.xml",
       "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/cleave.png",
       "order": 4
     },
     {
@@ -20,6 +21,7 @@
       "accent2": "#454CBD",
       "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/colourconvert.xml",
       "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/colourconvert.png",
       "order": 2
     },
     {
@@ -31,6 +33,7 @@
       "accent2": "#FF73A8",
       "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/lucent.xml",
       "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/lucent.png",
       "order": 3
     },
     {
@@ -42,6 +45,7 @@
       "accent2": "#20CFC1",
       "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/parity.xml",
       "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/parity.png",
       "order": 1
     }
   ]
