@@ -3,13 +3,13 @@
   <channel>
     <title>Cleave</title>
     <item>
-      <title>Version 1.0.5</title>
-      <pubDate>Fri, 04 Dec 2026 02:11:02 +0000</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <title>Version 1.0.6</title>
+      <pubDate>Fri, 04 Dec 2026 03:22:28 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.5/Cleave-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="LiefJdy0HAmffi3zo7JPTf4Wrch4Eqeo2awKrBCmAa34bhGdnQVM1EPMlExP48cvZadjF3ZeQ9S0xy3JF6l0BA==" length="2841175" />
+      <description><![CDATA[<p>Added support for merging clips & videos</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.6/Cleave-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="jaJiQr7MNRw0Fs5ZExfMMOWVRX39CqzEHSJ82uB7tuMv0LOmOBClbg7nzNS74VTmjNkzBX21bV6KBUsNTRG4Bw==" length="4176755" />
     </item>
   </channel>
 </rss>
