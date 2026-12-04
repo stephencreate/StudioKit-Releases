@@ -3,13 +3,13 @@
   <channel>
     <title>Lucent</title>
     <item>
-      <title>Version 1.0.3</title>
-      <pubDate>Fri, 04 Dec 2026 01:02:12 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>Version 1.0.4</title>
+      <pubDate>Fri, 04 Dec 2026 01:18:59 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Added support for snapping on canvas bounds, and drawing/painting against the ruler edge.</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.3/Lucent-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="lpumfiT8i9813VGbjWcGtC81wctq/RvpDZidLuC20uWyscxO7Q9KAvpgL8QGJjjcqqXXit9A3xEwAmrzp8eLDA==" length="1146323" />
+      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.4/Lucent-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="8MDK+h+HIfyBBN0bHHy2nakTB9bTlGC58ZKjIEhjBuP78a0Pn/YcXZa7eM6JCtN8vcrqY35aw+WfSbo3uYcJDg==" length="1173467" />
     </item>
   </channel>
 </rss>
