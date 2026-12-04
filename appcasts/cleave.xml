@@ -3,13 +3,13 @@
   <channel>
     <title>Cleave</title>
     <item>
-      <title>Version 1.0.4</title>
-      <pubDate>Fri, 04 Dec 2026 02:00:54 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>Version 1.0.5</title>
+      <pubDate>Fri, 04 Dec 2026 02:11:02 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Improvements and fixes</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.4/Cleave-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="hGZSlOROJ7bSx3odXZagNCRFjFzMpQjFuyb+4jLAHFbTi6KJpA9+Lr+xogeiEwj4RAkMcdYwqx3ag7Oz5mMcCg==" length="2828822" />
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.5/Cleave-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="LiefJdy0HAmffi3zo7JPTf4Wrch4Eqeo2awKrBCmAa34bhGdnQVM1EPMlExP48cvZadjF3ZeQ9S0xy3JF6l0BA==" length="2841175" />
     </item>
   </channel>
 </rss>
