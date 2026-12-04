@@ -3,13 +3,13 @@
   <channel>
     <title>StudioKit</title>
     <item>
-      <title>Version 1.0.1</title>
-      <pubDate>Thu, 03 Dec 2026 22:53:36 +0000</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Version 1.0.2</title>
+      <pubDate>Fri, 04 Dec 2026 00:45:08 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>First Public Preview Release</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.1/StudioKit-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="WBpSBoX5lsFoGhIGnDLuL+UMs60H+HNnutkS2FZOEJ2g4DEJnFogiUSLQ86U+DFLHYs/PRmD6LEi79ESi/mEBg==" length="2454812" />
+      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.2/StudioKit-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="7QUsQO7sZBrD5cvRFmNsvawC+HU6e+iwEGG924gSPMGauYht+1v5Y0KYjS8OImk28TgIJzINXbCC/eN6nvvqCQ==" length="2619925" />
     </item>
   </channel>
 </rss>
