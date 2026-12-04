@@ -3,13 +3,13 @@
   <channel>
     <title>Lucent</title>
     <item>
-      <title>Version 1.0.1</title>
-      <pubDate>Thu, 03 Dec 2026 22:52:39 +0000</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Version 1.0.2</title>
+      <pubDate>Fri, 04 Dec 2026 00:44:07 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>First Public Preview Release</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.1/Lucent-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="z83djN+mmGcVgF3K767dz+3owUhiv7lJ3YlqjfCj7cq4UyEhdce7+YTIP5I11KrDhHC9onM2Q+fkk1icK8KrDQ==" length="1145666" />
+      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.2/Lucent-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="lwKiZQQgJy9sRV7c8ik7sBOjga3YBY32064iszFhhGh9M6LgCnenERnanus0eDHJpZnu7UaDXogxnkYd6MyRDg==" length="1146341" />
     </item>
   </channel>
 </rss>
