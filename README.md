@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="StudioKit" src="https://github.com/user-attachments/assets/11d2dfed-a00b-4c6c-85cc-d489251b2173" />
+<img width="256" height="256" alt="StudioKit" src="https://github.com/user-attachments/assets/05a75783-c2ce-4178-af39-c5cc7dfc1a00" />
 <img width="792" height="780" alt="StudioKit Window" src="https://github.com/user-attachments/assets/40e20c06-2832-40fe-9bdb-90fcb5f5002f" />
 # StudioKit
 
