@@ -3,13 +3,13 @@
   <channel>
     <title>ColourConvert</title>
     <item>
-      <title>Version 1.0.3</title>
-      <pubDate>Fri, 04 Dec 2026 02:01:10 +0000</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>Version 1.0.4</title>
+      <pubDate>Fri, 04 Dec 2026 02:11:24 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Improvements and fixes</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/colourconvert-v1.0.3/ColourConvert-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="LMAX3jxlfnM0qsgFdMomKt5yAx36D2SWlIaNXVRomWixcfIVLx/9SsLzc0Wio8CsAHf08Zsj9+vWOGTNy13DDw==" length="2520895" />
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/colourconvert-v1.0.4/ColourConvert-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="V6aKunK2zKlVP24GVEwqSk+qnwAZf3CFJIrZr3ATSqXcxB3JY+skCrz6Z/liJDIsKsioqx6Txd7mJnEZ0OBGBg==" length="2524765" />
     </item>
   </channel>
 </rss>
