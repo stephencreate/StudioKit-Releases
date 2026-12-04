@@ -3,13 +3,13 @@
   <channel>
     <title>StudioKit</title>
     <item>
-      <title>Version 1.0.3</title>
-      <pubDate>Fri, 04 Dec 2026 02:02:23 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>Version 1.0.4</title>
+      <pubDate>Fri, 04 Dec 2026 02:13:23 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Improvements and fixes</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.3/StudioKit-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="fBlMbCFBZ0n1h4vB7UIxcKvCF5n3IFC2bim8xNA/cYv0BTaDQbprpKbnPwlq9Op8A0vdA5P3qL11vJB7nXIBCg==" length="2678529" />
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.4/StudioKit-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="A5Uy7LDj2XJxCeSBHKQhBHd3zcQWuCggYlQe69h7AXIYiHoTFZXEhGef0mM2KVeSlyLkcdHjTXCHkK3PDphsCA==" length="2681903" />
     </item>
   </channel>
 </rss>
