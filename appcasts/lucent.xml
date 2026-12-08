@@ -3,13 +3,13 @@
   <channel>
     <title>Lucent</title>
     <item>
-      <title>Version 1.0.7</title>
-      <pubDate>Fri, 04 Dec 2026 02:51:30 +0000</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <title>Version 1.0.8</title>
+      <pubDate>Tue, 08 Dec 2026 21:37:32 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Fixed support for snapping & straight brushstrokes, accessibility and permission settings must be enabled for these functions, the app should prompt you for these.</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.7/Lucent-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="oKC2qemb0Me+NNdC/72h1YwGuBEjIix/UFlS5Lq3OgoH3JXolXm8mh1jrtuXDfuSESNNqbPhlnd2YuYCQ6CyBQ==" length="1266092" />
+      <description><![CDATA[<p>3 Nnew apps: PressCheck, Docket & Dispatch</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.8/Lucent-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="BSw+dtafzZIWu0AhBYDd6RqmvFQBqVU3PmlsecviKPcJDHg2n/DH/g08FglrJeddo2f01KhJqrRJi7EMkensAg==" length="1266095" />
     </item>
   </channel>
 </rss>
