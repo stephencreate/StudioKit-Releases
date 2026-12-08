@@ -3,13 +3,13 @@
   <channel>
     <title>Lucent</title>
     <item>
-      <title>Version 1.0.8</title>
-      <pubDate>Tue, 08 Dec 2026 21:37:32 +0000</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <title>Version 1.0.9</title>
+      <pubDate>Tue, 08 Dec 2026 21:46:06 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>3 Nnew apps: PressCheck, Docket & Dispatch</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.8/Lucent-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="BSw+dtafzZIWu0AhBYDd6RqmvFQBqVU3PmlsecviKPcJDHg2n/DH/g08FglrJeddo2f01KhJqrRJi7EMkensAg==" length="1266095" />
+      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/lucent-v1.0.9/Lucent-1.0.9.dmg" type="application/octet-stream" sparkle:edSignature="B/awhPycAdo6AqLq1sqesPwW55V7daHf4QxBmLyrWkhI9fTZk+aEF3hqWUFERdK2Qxh+LUJiGeog9XlKz3qIDg==" length="1266116" />
     </item>
   </channel>
 </rss>
