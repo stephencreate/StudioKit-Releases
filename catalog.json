@@ -25,6 +25,30 @@
       "order": 2
     },
     {
+      "name": "Dispatch",
+      "bundleID": "design.stephenunderwood.dispatch",
+      "summary": "Rename, sort, list and zip final files for clients and printers.",
+      "symbol": "shippingbox",
+      "accent": "#D9900A",
+      "accent2": "#FFD34D",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/dispatch.xml",
+      "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/dispatch.png",
+      "order": 7
+    },
+    {
+      "name": "Docket",
+      "bundleID": "design.stephenunderwood.docket",
+      "summary": "Every client job in one place: checklists, files, moodboards and presentations.",
+      "symbol": "tray.full",
+      "accent": "#B3134F",
+      "accent2": "#FF6F91",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/docket.xml",
+      "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/docket.png",
+      "order": 6
+    },
+    {
       "name": "Lucent",
       "bundleID": "design.stephenunderwood.lucent",
       "summary": "A see-through glass ruler that floats over everything.",
@@ -47,6 +71,18 @@
       "minimumSystemVersion": "14.0",
       "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/parity.png",
       "order": 1
+    },
+    {
+      "name": "PressCheck",
+      "bundleID": "design.stephenunderwood.presscheck",
+      "summary": "Preflight PDFs for print, compare versions and stamp proofs.",
+      "symbol": "checkmark.seal",
+      "accent": "#0E8F6B",
+      "accent2": "#5BD9A0",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/presscheck.xml",
+      "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/presscheck.png",
+      "order": 5
     }
   ]
 }
