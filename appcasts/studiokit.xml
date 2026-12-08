@@ -3,13 +3,13 @@
   <channel>
     <title>StudioKit</title>
     <item>
-      <title>Version 1.0.6</title>
-      <pubDate>Tue, 08 Dec 2026 21:47:32 +0000</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <title>Version 1.0.7</title>
+      <pubDate>Tue, 08 Dec 2026 22:00:25 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.6/StudioKit-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="TCgJbuTVYmBaxnNXJd2BPO62S44SKfuQubAZqh3y1GOmxEuFd+2+rVg6975e3oMngETbSUs8wk73KtChC/AjDg==" length="2713731" />
+      <description><![CDATA[<p>3 new apps added to StudioKit, PressCheck, Docket & Dispatch</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.7/StudioKit-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="UDLM+5jNF56jJwbY/QHCHvShcWhB2knpZ64vZpndv1y0wupANMoeJxRL4Uo6KuE9GxIqmJlbKtc/NzX5fmFAAw==" length="2953552" />
     </item>
   </channel>
 </rss>
