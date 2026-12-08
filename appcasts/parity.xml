@@ -3,13 +3,13 @@
   <channel>
     <title>Parity</title>
     <item>
-      <title>Version 1.1.5</title>
-      <pubDate>Fri, 04 Dec 2026 02:12:45 +0000</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+      <title>Version 1.1.6</title>
+      <pubDate>Tue, 08 Dec 2026 21:38:18 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/parity-v1.1.5/Parity-1.1.5.dmg" type="application/octet-stream" sparkle:edSignature="oWkX4oZLa/iBLAFONrDUSHbGLqpnyPsaiUD2ToYyQNeXERmvIbMSdp/wi4Tq6Ocukmnccir+OO0lFd8Ep6FnAA==" length="3015007" />
+      <description><![CDATA[<p>3 Nnew apps: PressCheck, Docket & Dispatch</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/parity-v1.1.6/Parity-1.1.6.dmg" type="application/octet-stream" sparkle:edSignature="Vp68dbseEAjNpDjpuMoZ+96K0MtkJ1J2ME7O7J2KXwwriwXcj9qxEGh6SdJvJ0/M3X5R++/CEyWAQt2iSAr9Bw==" length="3027586" />
     </item>
   </channel>
 </rss>
