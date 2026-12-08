@@ -3,13 +3,13 @@
   <channel>
     <title>Cleave</title>
     <item>
-      <title>Version 1.0.7</title>
-      <pubDate>Tue, 08 Dec 2026 21:36:37 +0000</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <title>Version 1.0.8</title>
+      <pubDate>Tue, 08 Dec 2026 21:44:49 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>3 Nnew apps: PressCheck, Docket & Dispatch</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.7/Cleave-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="XAmSYu83cOwHsoD/zsrEBACCRuxVThlMohOcF4z6k7S1tK2QxgkrMWlVH/I0B9RlnrxtxJAx6e3/c47vRmykDg==" length="3104752" />
+      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.8/Cleave-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="/dZBhZHUA/Vr8gWPlir4XtbYvE3qUpkAR9aXIp7wTZu9lBC+3jOkl1V8PTn92oGMOOnJ+/Ul5sdzVFHiP2PWAw==" length="3104738" />
     </item>
   </channel>
 </rss>
