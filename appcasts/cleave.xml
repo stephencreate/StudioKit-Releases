@@ -3,13 +3,13 @@
   <channel>
     <title>Cleave</title>
     <item>
-      <title>Version 1.0.6</title>
-      <pubDate>Fri, 04 Dec 2026 03:22:28 +0000</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <title>Version 1.0.7</title>
+      <pubDate>Tue, 08 Dec 2026 21:36:37 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Added support for merging clips & videos</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.6/Cleave-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="jaJiQr7MNRw0Fs5ZExfMMOWVRX39CqzEHSJ82uB7tuMv0LOmOBClbg7nzNS74VTmjNkzBX21bV6KBUsNTRG4Bw==" length="4176755" />
+      <description><![CDATA[<p>3 Nnew apps: PressCheck, Docket & Dispatch</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/cleave-v1.0.7/Cleave-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="XAmSYu83cOwHsoD/zsrEBACCRuxVThlMohOcF4z6k7S1tK2QxgkrMWlVH/I0B9RlnrxtxJAx6e3/c47vRmykDg==" length="3104752" />
     </item>
   </channel>
 </rss>
