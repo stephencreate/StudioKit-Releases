@@ -3,13 +3,13 @@
   <channel>
     <title>ColourConvert</title>
     <item>
-      <title>Version 1.0.5</title>
-      <pubDate>Tue, 08 Dec 2026 21:36:54 +0000</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <title>Version 1.0.6</title>
+      <pubDate>Tue, 08 Dec 2026 21:45:29 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>3 Nnew apps: PressCheck, Docket & Dispatch</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/colourconvert-v1.0.5/ColourConvert-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="WvWyDVC8wuKirS6OMD6huvOl+NpQIxv2mZa51Rv5099s8r/KblJPMG5RzV8o9Lw1QxePMAKQ+0NQJ9cudVycBQ==" length="2554559" />
+      <description><![CDATA[<p>Improvements and fixes</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/colourconvert-v1.0.6/ColourConvert-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="YT9gKZavsKFS8iBDnGA3no+hdgqjrzC8LETjpWgJE69IfevowMxluE4X/tOaTw0fwieParXiSXHHCjeBVZckAA==" length="2554492" />
     </item>
   </channel>
 </rss>
