@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Docket</title>
+    <item>
+      <title>Version 1.0.1</title>
+      <pubDate>Tue, 08 Dec 2026 22:14:43 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new app for StudioKit 'Docket' to keep all your client admin and tasks organised from briefs to invoices.</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/docket-v1.0.1/Docket-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="UVWT5LjlTGltDiilLf2bTexyIc0zuQQJWYz2b0QpOyD5tmJN/CtUODaEE/9CZyVg+nGAhqbpPjoe1tPDmsxIAQ==" length="2772375" />
+    </item>
+  </channel>
+</rss>
