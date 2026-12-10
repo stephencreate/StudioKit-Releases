@@ -83,6 +83,18 @@
       "minimumSystemVersion": "14.0",
       "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/presscheck.png",
       "order": 5
+    },
+    {
+      "name": "Seam",
+      "bundleID": "design.stephenunderwood.seam",
+      "summary": "Trim, cut, split, merge and fade audio without losing quality.",
+      "symbol": "waveform",
+      "accent": "#0B7F93",
+      "accent2": "#3ED1C4",
+      "feedURL": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/appcasts/seam.xml",
+      "minimumSystemVersion": "14.0",
+      "icon": "https://raw.githubusercontent.com/stephencreate/StudioKit-Releases/main/icons/seam.png",
+      "order": 8
     }
   ]
 }
