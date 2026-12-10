@@ -3,13 +3,13 @@
   <channel>
     <title>StudioKit</title>
     <item>
-      <title>Version 1.0.7</title>
-      <pubDate>Tue, 08 Dec 2026 22:00:25 +0000</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <title>Version 1.0.8</title>
+      <pubDate>Thu, 10 Dec 2026 11:02:08 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>3 new apps added to StudioKit, PressCheck, Docket & Dispatch</p>]]></description>
-      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.7/StudioKit-1.0.7.dmg" type="application/octet-stream" sparkle:edSignature="UDLM+5jNF56jJwbY/QHCHvShcWhB2knpZ64vZpndv1y0wupANMoeJxRL4Uo6KuE9GxIqmJlbKtc/NzX5fmFAAw==" length="2953552" />
+      <description><![CDATA[<p>Added new app for StudioKit 'Seam' and added fixes and updates to 'Cleave'</p>]]></description>
+      <enclosure url="https://github.com/stephencreate/StudioKit-Releases/releases/download/studiokit-v1.0.8/StudioKit-1.0.8.dmg" type="application/octet-stream" sparkle:edSignature="SiDAEZhGENJPevR9mPGJ5Y8mAmF226yIzWeI5/Ek4wecvYVUPXo+aG6oZUDxiIGgGXfa68pMj1qh94ifRF44Bw==" length="2988904" />
     </item>
   </channel>
 </rss>
